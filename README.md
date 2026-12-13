@@ -195,7 +195,8 @@ To run the dashboard locally:
 
 ```bash
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone
+https://github.com/ugwuanyi-timothy/Naij-Traffic-Analytics.git
 
 ```
 
@@ -225,7 +226,7 @@ pip install -r requirements.txt
 
 
 
-**4. Obtain the trained model and place it in the dashboard's `models` folder as `best.pt`.**
+**4. The trained YOLOv8 model (best.pt) is in 'Traffic dashboard/models' folder.**
 
 
 
