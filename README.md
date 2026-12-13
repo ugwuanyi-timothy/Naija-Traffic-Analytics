@@ -163,31 +163,18 @@ The application also provides traffic statistics and downloadable reports for fu
 ```text
 
 Naija-Traffic-Analytics/
-
 │
-
 ├── Notebook/
-
 │ └── Naija_Traffic_Analytics.ipynb
-
 │
-
 ├── Images/
-
 │
-
 ├── Traffic report/
-
 │
-
 ├── Traffic dashboard/
-
 │
-
 ├── requirements.txt
-
 ├── README.md
-
 └── .gitignore
 
 ```
