@@ -120,7 +120,7 @@ The application also provides traffic statistics and downloadable reports for fu
 
 
 
-![Vehicle Detection](Images/vehicle_detection.png)
+![Vehicle Detection](Images/vehicle-detection.png)
 
 
 
@@ -128,7 +128,7 @@ The application also provides traffic statistics and downloadable reports for fu
 
 
 
-![Vehicle Tracking](Images/vehicle_tracking.png)
+![Vehicle Tracking](Images/vehicle-tracking.png)
 
 
 
@@ -136,7 +136,7 @@ The application also provides traffic statistics and downloadable reports for fu
 
 
 
-![Directional Counting](Images/directional_counting.png)
+![Directional Counting](Images/directional-counting.png)
 
 
 
@@ -144,7 +144,7 @@ The application also provides traffic statistics and downloadable reports for fu
 
 
 
-![Traffic Analysis](Images/traffic_analysis.png)
+![Traffic Analysis](Images/traffic-analysis.png)
 
 
 
